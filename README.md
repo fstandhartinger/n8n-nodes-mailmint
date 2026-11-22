@@ -10,6 +10,16 @@ type and a sentence of description, execute, see the value.
 
 MailMint is the API behind it.
 
+Two published n8n templates are built on this node:
+[File supplier invoice emails into Google
+Sheets](https://n8n.io/workflows/18943-file-supplier-invoice-emails-into-google-sheets-using-mailmint)
+watches a mailbox with the Email Trigger (IMAP) and appends one row per invoice, with a
+confidence and the verbatim source text for each value, and
+[Screen and triage invoice emails for
+approval](https://n8n.io/workflows/18867-screen-and-triage-invoice-emails-for-approval-with-mailmint)
+takes a message by webhook and decides, with reasons, which invoices a human still has to
+look at. In each, the settings you change sit together in one Set node near the start.
+
 > ### Status
 >
 > Published on npm as [`n8n-nodes-mailmint`](https://www.npmjs.com/package/n8n-nodes-mailmint)
