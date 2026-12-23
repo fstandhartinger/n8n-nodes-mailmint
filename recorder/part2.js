@@ -118,7 +118,7 @@ module.exports = async function part2(ctx) {
       await p.waitForTimeout(9000);
       await shot(p, '09-mailboxes');
       const mb = await p.locator('body').innerText();
-      log('mailbox listing shows an address:', /smooth-operator\.online/.test(mb));
+      log('mailbox listing shows an address:', /in\.app\.mintapis\.com/.test(mb));
       await caption(p, 'A real mailbox on the account, with its inbound address.', 3800);
       await p.waitForTimeout(1200);
     } else {

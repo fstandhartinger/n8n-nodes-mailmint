@@ -227,7 +227,7 @@ file as real n8n binary data, use **Message → Download Attachment**.
 For mail that should come *to* MailMint rather than through your own IMAP:
 
 1. **MailMint → Mailbox → Create**, give it a name and a schema. The response carries the
-   address, something like `k7m2xq4h9bwz@smooth-operator.online` — that is the inbound
+   address, something like `k7m2xq4h9bwz@in.app.mintapis.com` — that is the inbound
    domain of the hosted service. A MailMint you run yourself uses whatever its
    `INBOUND_DOMAIN` is set to.
 2. Point whatever sends the mail at that address.
